@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morse Vibe</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="phone">
+
+    <p class="app-title">MORSE VIBE</p>
+    <p class="app-sub">tap. type. feel the code.</p>
+
+    <label class="field-label" for="message">Message</label>
+    <textarea
+      id="message"
+      class="m-input"
+      placeholder="Type a message to convert…"
+    ></textarea>
+
+    <div class="m-output" id="output">
+      <span class="m-output-code" id="outputCode"></span>
+    </div>
+
+    <button class="m-button" id="vibrateBtn">VIBRATE</button>
+
+    <p class="m-helper" id="helperText">Haptic feedback active</p>
+
+  </div>
